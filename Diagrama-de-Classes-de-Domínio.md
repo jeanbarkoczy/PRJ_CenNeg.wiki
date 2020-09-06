@@ -9,8 +9,4 @@
 
 
 ### Padrões de Projeto
-1. Iterator- além de acessar os elementos sem conhecer a
-estrutura interna do agregado, pode ser desejável
-percorrer o agregado de diferentes formas, sem
-poluir a interface com inúmeros métodos para isso
-e mantendo controle do percurso.
+1. Policy ou Strategy - Na classe entidade, suas associações delega as responsabilidades para as outras classes.
