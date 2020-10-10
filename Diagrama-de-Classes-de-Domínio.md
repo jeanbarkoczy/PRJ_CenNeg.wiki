@@ -1,5 +1,5 @@
 ### Novas alterações no diagrama de classe de domínio 
-![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20Classe%20de%20dominio_v2.jpg)
+![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20de%20Classe%20de%20Dominio%20v2.png)
 
 
 
