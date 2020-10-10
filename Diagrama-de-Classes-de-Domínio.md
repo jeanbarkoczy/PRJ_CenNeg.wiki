@@ -1,3 +1,4 @@
+### Novas alterações no diagrama de classe de domínio 
 ![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20Classe%20de%20dominio_v2.jpg)
 
 
