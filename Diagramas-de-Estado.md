@@ -1,5 +1,5 @@
 ### Diagrama de Estado Cliente 
-![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama_de_Estados_-_Cliente.jpeg)
+![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama_de_Estados_-_Cliente_%20Novo.jpg)
 
 
 
