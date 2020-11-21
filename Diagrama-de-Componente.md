@@ -1,1 +1,1 @@
-![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20de%20Atividades.jpeg)
+![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20de%20Componentes%20Final.png)
