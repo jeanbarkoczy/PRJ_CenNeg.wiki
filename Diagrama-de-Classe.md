@@ -1,1 +1,1 @@
-![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama%20de%20Classe.png)
+![](https://github.com/jeanbarkoczy/PRJ_CenNeg/blob/master/Diagrama_Classe%20Final.jpg)
